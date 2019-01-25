@@ -17,7 +17,7 @@ Are we going to leave Jenkins artifacts on disk and store paths in the DB?
 
 Are we going to store the artifacts themselves in the DB?
 
-For Jenkins artifacts, are we going to provide raw output from public tests? If we're serving artifacts from disk, will private test results potentially be exposed through manually composed test result queries?
+For Jenkins artifacts, are we going to provide raw output from public tests? If we're serving artifacts from disk, will private test results potentially be exposed through manually composed test result queries? Will students be able to see other students' results?
 
 ### How do we store artifacts in PostgreSQL?
 
