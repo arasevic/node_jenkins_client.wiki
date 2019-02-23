@@ -12,5 +12,11 @@ I *think* these are run in order, so the order is important, since the RabbitMQ 
 
 ## RabbitMQ
 
-**TBD**
+The default administrator username and password are both `guest`.
+
+In RabbitMQ, you will need to create a queue and a routing key. The queue is created under the "Queues" tab. Under "Exchanges", select the `amq.topic` exchange and configure a new binding. The target should be the queue you created, and the routing key can be whatever you like. Using the same name as the queue is a reasonable idea. No arguments need to be provided, as far as I can tell (things seem to work fine without arguments).
+
+## node_jenkins_client
+
+See [default.yml](../../blob/devel/default.yml) for an example of configuration. A configuration file is passed to the node app as the optional command line argument to [bin/node_jenkins_client](../../blob/devel/bin/node_jenkins_client).
 
